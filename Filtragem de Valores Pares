@@ -1,0 +1,14 @@
+<?php
+
+
+$valores = [12, 5, 8, 21, 14, 7, 30];
+$pares = [];
+
+foreach ($valores as $numero){
+    if($numero % 2 == 0){
+        $pares[] = $numero;
+    }
+    
+}
+
+print_r($pares);
